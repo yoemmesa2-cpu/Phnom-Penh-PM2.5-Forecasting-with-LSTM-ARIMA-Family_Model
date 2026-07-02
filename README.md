@@ -1,8 +1,12 @@
-<<<<<<< HEAD
+
 # Phnom Penh PM2.5 Forecasting
 
 This project focuses on forecasting PM2.5 air pollution levels in Phnom Penh using time series forecasting methods and deep learning approaches. The study combines historical air quality and meteorological data, performs data cleaning and feature engineering, and evaluates forecasting models for short-term and long-term horizons.
-
+# Project Member
+1. YOEM MESA
+2. YEAB KHEMRA
+3. VOUN VICHIKA
+4. SREANG RAKSMEY
 ## Project Overview
 
 Air quality forecasting is important for public health, environmental monitoring, and urban planning. In this project, we build and compare forecasting models to predict PM2.5 concentrations in Phnom Penh for:
